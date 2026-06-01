@@ -1,0 +1,124 @@
+{
+  "fields": [
+    {
+      "id": 1,
+      "name": "Padel",
+      "type": "Panoramic Court",
+      "price_per_hour": 150000,
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "basket",
+      "type": "paltisin",
+      "price_per_hour": 500000,
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": "ring boxing new",
+      "type": "gym pine new",
+      "price_per_hour": 55000,
+      "active": true
+    }
+  ],
+  "renters": [
+    {
+      "id": 1,
+      "name": "chandra",
+      "phone": "085665657876"
+    },
+    {
+      "id": 2,
+      "name": "bams",
+      "phone": "0862536475"
+    },
+    {
+      "id": 3,
+      "name": "danis",
+      "phone": "08768374855"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "field_id": 1,
+      "renter_id": 1,
+      "date": "2026-11-11",
+      "start_hour": 19,
+      "duration": 2,
+      "total_price": 400000,
+      "status": "completed",
+      "created_at": "2026-05-19T17:22:54"
+    },
+    {
+      "id": 2,
+      "field_id": 1,
+      "renter_id": 2,
+      "date": "2026-11-11",
+      "start_hour": 15,
+      "duration": 2,
+      "total_price": 400000,
+      "status": "booked",
+      "created_at": "2026-05-19T17:38:11"
+    },
+    {
+      "id": 3,
+      "field_id": 3,
+      "renter_id": 3,
+      "date": "2026-06-01",
+      "start_hour": 9,
+      "duration": 1,
+      "total_price": 55000,
+      "status": "completed",
+      "created_at": "2026-06-01T11:23:14"
+    },
+    {
+      "id": 4,
+      "field_id": 2,
+      "renter_id": 1,
+      "date": "2026-06-01",
+      "start_hour": 9,
+      "duration": 2,
+      "total_price": 1000000,
+      "status": "booked",
+      "created_at": "2026-06-01T11:29:23"
+    },
+    {
+      "id": 5,
+      "field_id": 3,
+      "renter_id": 3,
+      "date": "2026-06-01",
+      "start_hour": 13,
+      "duration": 5,
+      "total_price": 275000,
+      "status": "booked",
+      "created_at": "2026-06-01T11:52:22"
+    },
+    {
+      "id": 6,
+      "field_id": 3,
+      "renter_id": 3,
+      "date": "2026-06-01",
+      "start_hour": 18,
+      "duration": 2,
+      "total_price": 110000,
+      "status": "booked",
+      "created_at": "2026-06-01T11:54:44"
+    },
+    {
+      "id": 7,
+      "field_id": 1,
+      "renter_id": 2,
+      "date": "2026-06-01",
+      "start_hour": 9,
+      "duration": 10,
+      "total_price": 1500000,
+      "status": "booked",
+      "created_at": "2026-06-01T12:00:30"
+    }
+  ],
+  "next_field_id": 4,
+  "next_renter_id": 4,
+  "next_booking_id": 8
+}
